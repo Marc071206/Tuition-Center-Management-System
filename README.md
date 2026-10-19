@@ -12,7 +12,7 @@ Group assignment
 - Student Reviews (saved to file)
 
 ## How to Run
-g++ main.cpp -o tuition
+g++ TuitionCenterSystem.cpp -o tuition
 ./tuition
 
 ## My Contribution
